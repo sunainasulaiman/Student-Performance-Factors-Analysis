@@ -71,6 +71,108 @@ The following data cleaning activities have been performed:
 8. **Invalid Value Correction:** Examined exam scores exceeding the maximum possible score and corrected values above 100 to 100.
 9. **Cleaned Dataset Export:** Exported the cleaned dataset into CSV format.
 
+
+##  Exploratory Data Analysis (EDA)
+
+EDA was performed to understand the dataset, examine distributions, identify relationships, and discover patterns.
+
+### Objectives of EDA
+* Understand the distribution of student performance.
+* Identify factors affecting students' exam scores.
+* Analyse relationships between numerical variables.
+* Compare exam performance across different categories.
+* Identify patterns, trends and correlations.
+
+A. Univariate Analysis
+Univariate analysis was performed to study individual variables.
+
+B. Bivariate Analysis
+Bivariate analysis was performed to understand the relationship between two variables.
+
+C. Multivariate Analysis
+Multivariate analysis was performed to examine the relationship between multiple variables simultaneously.
+
+
+1. Academic Factors
+
+- Hours Studied
+
+- Previous Scores
+
+- Tutoring Sessions
+
+- Parental Involvement
+
+- Motivation Level
+
+2. Family Background Factors
+
+- Family Income
+
+- Parental Education Level
+
+- Parental Involvement
+
+3. Physical and Lifestyle Factors
+
+- Sleep Hours
+
+- Physical Activity
+
+- Attendance
+
+4. School Environment Factors
+
+- Teacher Quality
+
+- School Type
+
+- Access to Resources
+
+- Internet Access
+
+5. Personal and Social Factors
+
+- Gender
+
+- Peer Influence
+
+- Extracurricular Activities
+
+- Learning Disabilities
+
+## Visualization
+
+- Distribution of Exam Scores - Histogram - Seaborn
+
+- Peer Influence Among Students - Countplot - Seaborn
+
+- Gender Distribution - Pie Chart - Matplotlib
+
+- Resource Accessing Among Students - Histogram - Plotly
+
+- Study Hours Vs Exam Score - Regression Plot - Seaborn
+
+- Tutoring Sessions Vs Exam Score - Bar plot - Seaborn
+
+- Average Exam Score by Family_Income - Bar plot - Seaborn
+
+- Average Exam Score by Distance From Home - Bar plot - Seaborn
+
+- Average Exam Score by Parental Involvement - Bar plot - Seaborn
+
+- Correlation Heat Map of Numerical Columns - Heat map - Seaborn
+
+- Teacher Quality vs School Type vs Average Exam Score - Grouped Bar chart -Seaborn
+
+- Parental Involvement × Motivation Level vs Exam Score - Grouped Bar Chart - Seaborn
+
+- Previous Scores × Motivation Level vs Exam Score - Multi-Line Plot - Plotly
+
+
+
+
+
 ## 📁 Project Structure
 
 ```text
