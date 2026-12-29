@@ -169,8 +169,37 @@ Multivariate analysis was performed to examine the relationship between multiple
 
 - Previous Scores × Motivation Level vs Exam Score - Multi-Line Plot - Plotly
 
+## Key Insights
 
+- Attendance and study hours have a positive relationship with exam scores.
 
+- Students with higher parental involvement show slightly better performance.
+
+- Teacher quality shows some variation in student scores.
+
+- Students with positive peer influence have slightly higher average scores.
+
+- Public and private school students have similar average exam scores.
+
+- Lifestyle factors show relatively small differences in exam performance.
+
+## Recommendations
+
+- Encourage regular class attendance.
+
+- Develop good study habits among students.
+
+- Increase parental involvement in education.
+
+- Provide additional support to students who need it.
+
+- Improve teaching methods and learning facilities.
+
+- Encourage positive peer relationships and healthy lifestyles.
+
+## Conclusion
+
+This project helped identify different factors related to student academic performance. Attendance and study hours show stronger relationships with exam scores compared to several other factors. The analysis highlights the importance of understanding students' academic and personal backgrounds to support better learning outcomes.
 
 
 ## 📁 Project Structure
